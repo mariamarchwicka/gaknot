@@ -181,3 +181,10 @@ signature calculations, convention alignment, and generation of algebraically
 slice knot examples.
 The current `src/gaknot/legacy/compute_signature.sage` retains part of that
 work.
+
+## License
+
+`gaknot` is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See [LICENSE](LICENSE) for the full text.
